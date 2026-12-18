@@ -1,0 +1,8 @@
+{
+  "name": "Hunt by RareBreed University",
+  "description": "A structured 5-phase career program that takes fresh graduates, career switchers, and professionals from unprepared to job-ready and hired.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
